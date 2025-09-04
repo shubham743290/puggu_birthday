@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ishita Birthday Special</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body {
+      font-family: "Noto Sans Bengali", sans-serif;
+      text-align: center;
+      background: linear-gradient(45deg,#ff758c,#ff7eb3);
+      color: white;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      transition: background 1s;
+      overflow: hidden;
+      padding: 20px;
+    }
+    h1 {
+      font-size: 1.8em;
+      margin: 20px;
+      animation: glow 1.5s infinite alternate;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #fff,0 0 20px #ff2,0 0 30px #f0f; }
+      to { text-shadow: 0 0 20px #ff4,0 0 30px #0ff,0 0 40px #0ff; }
+    }
+    button {
+      margin-top: 20px;
+      padding: 12px 24px;
+      border:none;
+      border-radius: 30px;
+      background:#fff;
+      color:#d63384;
+      font-weight:bold;
+      cursor:pointer;
+      font-size:1em;
+      transition:0.3s;
+    }
+    button:hover {background:#ffe6f2;transform:scale(1.1);}
+    .hidden {display:none;}
+    .emoji {
+      position: fixed;
+      font-size: 26px;
+      animation: floatUp 5s linear infinite;
+    }
+    @keyframes floatUp {
+      from { transform: translateY(100vh) scale(0.5); opacity: 1; }
+      to { transform: translateY(-10vh) scale(1.5); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Pages (1–20) -->
+  <div class="page" id="page1">
+    <h1>🎂 শুভ জন্মদিন আমার Puggu 🥺❤️</h1>
+    <button onclick="nextPage()">Next ➡️</button>
+  </div>
+
+  <div class="page hidden" id="page2">
+    <h1>Tomar ai jonmodin khub khub sundor vabe katuk . Onek onek sustho thako sukhe thako valo thako . R amar sathe thako go 🫣.</h1>
+    <button onclick="nextPage()">Next ➡️</button>
+  </div>
+
+  <div class="page hidden" id="page3">
+    <h1>Tumi amar kache khub jotner manus go . Tomake ami khub khub valobashi .  Tumi sob somoy avabei amar pase theke pugguuuu 🥹🧿</h1>
+    <button onclick="nextPage()">Next ➡️</button>
+  </div>
+
+  <div class="page hidden" id="page4">
+    <h1>💖 Pugguuuu<br>💖 Puchkuuuu<br>💖 Sonpapriiiii<br>💖 Bouuuuu<br>💖 Bacchaaa<br>💖 Puchuu<br>💖 Sonaa<br>💖 Mrs. Maitra</h1>
+    <button onclick="nextPage()">Next ➡️</button>
+  </div>
+
+  <div class="page hidden" id="page5">
+    <h1>Tomar jibonerr sob eaccheee puronnn hokkk. Ar jegulo hote badha asbeee ami to achiii tomar sathe sob badha amra aksathe peria jaboooo.taiiii na pugguuuu 🥹?</h1>
+    <button onclick="nextPage()">Next ➡️</button>
+  </div>
+
+  <div class="page hidden" id="page6">
+    <h1>Tumi saradin ph gatte valo basho <br>Fb , insta , wp sudhu aisob I korooo <br>Tomar suvo k valoi baso na tai na pugguuu 🥹?????</h1>
+    <button onclick="nextPage()">Next ➡️</button>
+  </div>
+
+  <div class="page hidden" id="page7">
+    <h1>Tumiii amar jibon kothain somoy er songhiii tumi avabei amar pase theke jeo . Kokhonoi amar hat ta cherooo naaa babuuuu 😭😭</h1>
+    <button onclick="nextPage()">Next ➡️</button>
+  </div>
+
+  <div class="page hidden" id="page8">
+    <h1>Tomar wish jeno avabei puron hoi jevabe tomar bethun clg a bengali honours nia porar sopno ta puron holooo . Ar avabei sob kota sopno puron a ami jenooo tomarrrr paseeee takteee pariiiii 😁❤️</h1>
+    <button onclick="nextPage()">Next ➡️</button>
+  </div>
+
+  <div class="page hidden" id="page9">
+    <h1>Tumii onekkkkkkkk onekkkkkkkk strong achooo 💪<br>Arooo onekkkkkkkk strong hoteee hobeeeeeee ❤️<br>Ami sob somoy tomar pase takbo avabeiiiiii ☺️💯</h1>
+    <button onclick="nextPage()">Next ➡️</button>
+  </div>
+
+  <div class="page hidden" id="page10">
+    <h1>Akhaneiii seshhhh noiiii</h1>
+    <button onclick="nextPage()">Next ➡️</button>
+  </div>
+
+  <div class="page hidden" id="page11">
+    <h1>Aroo acheee daraoooo</h1>
+    <button onclick="nextPage()">Next ➡️</button>
+  </div>
+
+  <div class="page hidden" id="page12">
+    <h1>Oiiiii kiii go aro ache bollam jeee</h1>
+    <button onclick="nextPage()">Next ➡️</button>
+  </div>
+
+  <div class="page hidden" id="page13">
+    <h1>Ache achee akhono acheee darooooo</h1>
+    <button onclick="nextPage()">Next ➡️</button>
+  </div>
+
+  <div class="page hidden" id="page14">
+    <h1>Sortiiii acheee go</h1>
+    <button onclick="nextPage()">Next ➡️</button>
+  </div>
+
+  <div class="page hidden" id="page15">
+    <h1>Ar ektuuuuuu</h1>
+    <button onclick="nextPage()">Next ➡️</button>
+  </div>
+
+  <div class="page hidden" id="page16">
+    <h1>Ai to abar dekhbeeee</h1>
+    <button onclick="nextPage()">Next ➡️</button>
+  </div>
+
+  <div class="page hidden" id="page17">
+    <h1>Pugguuuu dekhbeee to abarrrr</h1>
+    <button onclick="nextPage()">Next ➡️</button>
+  </div>
+
+  <div class="page hidden" id="page18">
+    <h1>Neo abar dekho</h1>
+    <button onclick="nextPage()">Next ➡️</button>
+  </div>
+
+  <div class="page hidden" id="page19">
+    <h1>Porer ta tei ache</h1>
+    <button onclick="nextPage()">Next ➡️</button>
+  </div>
+
+  <div class="page hidden" id="page20">
+    <h1>I loveeee youuuuuu <br>Myyyyyyy everything ☺️🩷<br><br>- Tomar suvooo</h1>
+    <button onclick="restart()">আবার শুরু করো 🔄</button>
+  </div>
+
+  <!-- YouTube Music autoplay -->
+  <iframe width="0" height="0"
+  src="https://www.youtube.com/embed/rOUuGvJkBrQ?autoplay=1&loop=1&playlist=rOUuGvJkBrQ"
+  frameborder="0" allow="autoplay"></iframe>
+
+  <script>
+    let currentPage = 1;
+    function nextPage(){
+      document.getElementById("page"+currentPage).classList.add("hidden");
+      currentPage++;
+      if(document.getElementById("page"+currentPage)){
+        document.getElementById("page"+currentPage).classList.remove("hidden");
+        // backgrounds পরিবর্তন
+        let colors = [
+          "linear-gradient(45deg,#ff758c,#ff7eb3)",
+          "linear-gradient(45deg,#36d1dc,#5b86e5)",
+          "linear-gradient(45deg,#ff9a9e,#fad0c4)",
+          "linear-gradient(45deg,#a18cd1,#fbc2eb)",
+          "linear-gradient(45deg,#ffecd2,#fcb69f)",
+          "linear-gradient(45deg,#fddb92,#d1fdff)",
+          "linear-gradient(45deg,#4facfe,#00f2fe)",
+          "linear-gradient(45deg,#43e97b,#38f9d7)",
+          "linear-gradient(45deg,#f093fb,#f5576c)",
+          "linear-gradient(45deg,#30cfd0,#330867)"
+        ];
+        document.body.style.background = colors[Math.floor(Math.random()*colors.length)];
+      }
+    }
+    function restart(){
+      document.getElementById("page"+currentPage).classList.add("hidden");
+      currentPage=1;
+      document.getElementById("page1").classList.remove("hidden");
+      document.body.style.background="linear-gradient(45deg,#ff758c,#ff7eb3)";
+    }
+
+    // Floating emojis (different every time)
+    const emojis = ["💖","🥰","✨","🌹","💫","😍","🎉","🕊️","🌸","❤️‍🔥"];
+    setInterval(()=>{
+      let e=document.createElement("div");
+      e.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
+      e.classList.add("emoji");
+      e.style.left=Math.random()*100+"vw";
+      e.style.animationDuration= (3+Math.random()*3)+"s";
+      document.body.appendChild(e);
+      setTimeout(()=>e.remove(),6000);
+    },800);
+  </script>
+
+</body>
+</html>
